@@ -4,8 +4,8 @@ Teléfono y Mensajes para el móvil, con su programa para el ordenador: llamadas
 
 **Aplicación gratuita para Windows y Android desarrollada por [Masoft.es](https://masoft.es)**
 
-- **Windows 1.5.0:** [instalador](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.5.0/MADialer_Setup_v1.5.0.exe) o [ejecutable único](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.5.0/MADialer_v1.5.0.exe)
-- **Android 2.1.5:** [APK](https://github.com/MaSoft/MADialer/releases/download/android-v2.1.5/MADialer-2.1.5.apk)
+- **Windows 1.6.0:** [instalador](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.6.0/MADialer_Setup_v1.6.0.exe) o [ejecutable único](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.6.0/MADialer_v1.6.0.exe)
+- **Android 2.2.4:** [APK](https://github.com/MaSoft/MADialer/releases/download/android-v2.2.4/MADialer-2.2.4.apk)
 
 Más información y los manuales también en [masoft.es](https://masoft.es/descargas.html#madialer).
 
@@ -13,12 +13,12 @@ Más información y los manuales también en [masoft.es](https://masoft.es/desca
 
 El programa del ordenador no llama ni envía nada por sí mismo: trabaja con lo que le manda el móvil por la Wi-Fi, emparejados con un código QR y cifrado, y lo que cambias en el PC se hace en el móvil al sincronizar. Sin nube.
 
-## Windows 1.5.0
+## Windows 1.6.0
 
-**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MADialer/releases/tag/escritorio-v1.5.0)
+**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MADialer/releases/tag/escritorio-v1.6.0)
 
-- **Instalador:** [`MADialer_Setup_v1.5.0.exe`](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.5.0/MADialer_Setup_v1.5.0.exe) · 44,8 MB · SHA-256 `7d6165602b29dcd988ce236217f88c8d6ef23efffa17bc0ff266d1f89907d1a3`
-- **Ejecutable único (sin instalar):** [`MADialer_v1.5.0.exe`](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.5.0/MADialer_v1.5.0.exe) · 66,4 MB · SHA-256 `8198bb0fd026ac97394d324ec8cccd612141d5a7a4ed24a3984109e0606d5305`
+- **Instalador:** [`MADialer_Setup_v1.6.0.exe`](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.6.0/MADialer_Setup_v1.6.0.exe) · 44,8 MB · SHA-256 `0a23e52eab2cee13838f2be476fc2b6072cade7be0c1e8bb82d801b1a3a00236`
+- **Ejecutable único (sin instalar):** [`MADialer_v1.6.0.exe`](https://github.com/MaSoft/MADialer/releases/download/escritorio-v1.6.0/MADialer_v1.6.0.exe) · 66,4 MB · SHA-256 `63efa612287643de59012ec467bca81384418afd533e963ff20df7eebf1a8dc2`
 
 ### Qué hace
 - Contactos en grande: tabla con búsqueda, filtros por cuenta, grupo y tipo, selección múltiple y ficha con todo de esa persona.
@@ -49,11 +49,11 @@ El programa del ordenador no llama ni envía nada por sí mismo: trabaja con lo 
 | ![Estadísticas](capturas/06-pc-pc_estadisticas.webp)<br>**Estadísticas.** Llamadas por mes y con quién hablas más. | ![Bloqueos](capturas/07-pc-pc_bloqueos.webp)<br>**Bloqueos.** Las mismas reglas del móvil, con registro y probador. |
 | ![Respuestas y plantillas](capturas/08-pc-pc_respuestas.webp)<br>**Respuestas y plantillas.** Con formato de WhatsApp y vista previa. | ![Copias y exportar](capturas/09-pc-pc_copias.webp)<br>**Copias y exportar.** Copias cifradas y todos los formatos de exportar. |
 
-## Android 2.1.5
+## Android 2.2.4
 
-**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MADialer/releases/tag/android-v2.1.5)
+**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MADialer/releases/tag/android-v2.2.4)
 
-- **APK:** [`MADialer-2.1.5.apk`](https://github.com/MaSoft/MADialer/releases/download/android-v2.1.5/MADialer-2.1.5.apk) · 48,6 MB · SHA-256 `8809061383793b70964d34712187a6c80fa51a54423d232efb0e7cb00a7b8c6b`
+- **APK:** [`MADialer-2.2.4.apk`](https://github.com/MaSoft/MADialer/releases/download/android-v2.2.4/MADialer-2.2.4.apk) · 48,8 MB · SHA-256 `2aec625ad4daa0cf62caf83668aea70ae52c10947e469a59264dafc791b05c22`
 
 ### Qué hace
 - Sustituye a Teléfono y Mensajes: llamada entrante a pantalla completa, avisos de perdidas y SMS.
